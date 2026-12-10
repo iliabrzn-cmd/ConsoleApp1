@@ -1,0 +1,95 @@
+[
+  {
+    "Id": "620032c8-c384-426f-aa58-3dac3ecb2814",
+    "FullName": "Giorgi Beridze",
+    "Age": 28,
+    "Nationality": "",
+    "Languages": [],
+    "Experience": "",
+    "Position": "Manager",
+    "Salary": 2800,
+    "HiredAt": "2023-03-01T00:00:00",
+    "IsActive": true,
+    "TenureYears": 3
+  },
+  {
+    "Id": "8ba9288e-6218-44ed-afef-d3fd980e5e1c",
+    "FullName": "Nino Kapanadze",
+    "Age": 25,
+    "Nationality": "",
+    "Languages": [],
+    "Experience": "",
+    "Position": "Sales Specialist",
+    "Salary": 1500,
+    "HiredAt": "2024-06-15T00:00:00",
+    "IsActive": true,
+    "TenureYears": 2
+  },
+  {
+    "Id": "a155c9a9-62b4-4849-9dd7-be374bbbef7e",
+    "FullName": "Luka Maisuradze",
+    "Age": 23,
+    "Nationality": "",
+    "Languages": [],
+    "Experience": "",
+    "Position": "Tech Support",
+    "Salary": 1650,
+    "HiredAt": "2025-01-10T00:00:00",
+    "IsActive": true,
+    "TenureYears": 1
+  },
+  {
+    "Id": "0bc3a34b-81a3-4467-a5fb-4f398c7b5d99",
+    "FullName": "Mariam Lomidze",
+    "Age": 26,
+    "Nationality": "",
+    "Languages": [],
+    "Experience": "",
+    "Position": "Inventory \u0026 Logistics",
+    "Salary": 1550,
+    "HiredAt": "2024-11-01T00:00:00",
+    "IsActive": false,
+    "TenureYears": 2
+  },
+  {
+    "Id": "9d16be74-2f0b-4452-ba76-80e6e2075762",
+    "FullName": "Davit Gelashvili",
+    "Age": 31,
+    "Nationality": "",
+    "Languages": [],
+    "Experience": "",
+    "Position": "Senior Consultant",
+    "Salary": 1950,
+    "HiredAt": "2022-09-20T00:00:00",
+    "IsActive": true,
+    "TenureYears": 4
+  },
+  {
+    "Id": "34511dc1-ef57-4d67-8bb1-5a1c80ee047e",
+    "FullName": "Ilia Barazna",
+    "Age": 16,
+    "Nationality": "",
+    "Languages": [],
+    "Experience": "",
+    "Position": "manager",
+    "Salary": 2000,
+    "HiredAt": "2026-12-06T11:57:22.6205467+04:00",
+    "IsActive": false,
+    "TenureYears": 0
+  },
+  {
+    "Id": "ae9d78fa-e895-43c6-a5ae-5e7896c1a34b",
+    "FullName": "Nika Barazna",
+    "Age": 39,
+    "Nationality": "Georgian",
+    "Languages": [
+      "Georgian English Russian"
+    ],
+    "Experience": "wissol",
+    "Position": "universal",
+    "Salary": 4500,
+    "HiredAt": "2026-12-08T22:27:25.7128653+04:00",
+    "IsActive": true,
+    "TenureYears": 0
+  }
+]

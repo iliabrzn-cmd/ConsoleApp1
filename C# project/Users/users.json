@@ -1,0 +1,112 @@
+[
+  {
+    "Id": "b6c3e97c-018c-4682-9800-914a9b93f2cd",
+    "Name": "NIka Barazna",
+    "FirstName": "NIka",
+    "LastName": "Barazna",
+    "Status": 2,
+    "Email": "Nika@gmail.com",
+    "PasswordSalt": "2C5IUdZAhWtewwHJb8\u002BYNg==",
+    "PasswordHash": "U7fO3CmZ\u002Bi3n6q//Ejeccv9E411JRMDOUoSGzJSg7lU="
+  },
+  {
+    "Id": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 2,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "x2LZhhOi4n3DkVrr20v2\u002Bg==",
+    "PasswordHash": "4Titcqe1l8gS2j2EuTycc00d4czxtuV/tLFN6oMf3Hs="
+  },
+  {
+    "Id": "33ba1920-cc82-485c-8087-7e6752e5e1d5",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "/PgugUXBX9u2uesE5kS1uA==",
+    "PasswordHash": "ezAYvvgpKIAm2BpwVHPoBujyxIa/vlhyeObWJ7w73yI="
+  },
+  {
+    "Id": "6e3550e8-cf5c-4d56-bacd-527b0a5afa29",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "3irfoi3rn@gmail.com",
+    "PasswordSalt": "kAOXxrdMA3VOoyI3RkDsDg==",
+    "PasswordHash": "yLCi\u002BJE/2b5idUOZzA/e6BPMs1EtGA4qBUYo4hKbxpE="
+  },
+  {
+    "Id": "9240048c-a61b-4a69-bd60-70df12b0deb7",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 2,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "UEvW5TRlmHkNta63ErI3ZQ==",
+    "PasswordHash": "lvl/K7s52nWIBBbGSmEPGLWqT52Tyt29G6gqr0LtZqY="
+  },
+  {
+    "Id": "00b8b04b-1b67-4b05-be51-d301dd84b8d3",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 1,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "zzq/gxW5zxyC1pvdMGdfJg==",
+    "PasswordHash": "YJ/xl9XY0r\u002Bq0fBfPZiZ7zUhojSD0jcSoc/Q5Gw3q\u002BA="
+  },
+  {
+    "Id": "445375fc-e680-4cc0-8680-07b90b2fc206",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "mnVFuIe3qTZrfP2fLuvDtA==",
+    "PasswordHash": "i2ovQkSfdDX\u002BdvYJ771wlHscpAVeZuIwvqb9vFxIfm0="
+  },
+  {
+    "Id": "50a727dd-3f8d-4096-871a-6e21e28fccf4",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 1,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "oLw1XykLUXk9pemXOCzNXw==",
+    "PasswordHash": "nJX/VUeMgPP2CxFTx\u002Bt074ITZuJhwT3D50Fo4c\u002BqYh8="
+  },
+  {
+    "Id": "820a7f2a-59a8-410d-8168-6100b7da35e8",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "NaONHfX7f8JPKcEybExzCw==",
+    "PasswordHash": "1gGu//l5xNnWEc2vcoIuytfCvYS6lteCcp4SM\u002BAEirg="
+  },
+  {
+    "Id": "ff0fea49-a20d-46b1-9297-3ce44b96d9ae",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "jPlzhX/t7MyL6Yfk3Db3/A==",
+    "PasswordHash": "fSYHJW9GeQ77FUEMCmo\u002BKOsww5pgzPJu1VaPOzHZrG8="
+  },
+  {
+    "Id": "9b425c3a-df2b-40e3-ba12-b7799f314196",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "nTZptFhpfv9oayHaJay9wA==",
+    "PasswordHash": "nfxw2r04/Otb\u002Bw21Rw0KQQJbuy510J9X3Npv5Uhp6o0="
+  }
+]

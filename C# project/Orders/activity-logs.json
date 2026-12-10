@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "5eb6134e-28b5-4b90-a0c3-fccb17f5812a",
+    "Timestamp": "2026-12-04T20:35:50.0144591+04:00",
+    "UserId": "9b425c3a-df2b-40e3-ba12-b7799f314196",
+    "UserName": "Ilia Barazna",
+    "ActivityType": "Registration",
+    "Details": "Registered account for Ilia Barazna"
+  },
+  {
+    "Id": "57e558c5-b416-4233-bd61-34dfcf10f3dd",
+    "Timestamp": "2026-12-04T22:15:19.3293122+04:00",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "UserName": "Ilia Barazna",
+    "ActivityType": "Login",
+    "Details": "User Ilia Barazna logged in"
+  },
+  {
+    "Id": "0919aa94-33a0-48d1-9895-05946e2667d6",
+    "Timestamp": "2026-12-04T22:32:30.4790087+04:00",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "UserName": "Ilia Barazna",
+    "ActivityType": "Login",
+    "Details": "User Ilia Barazna logged in"
+  }
+]

@@ -1,0 +1,203 @@
+[
+  {
+    "Id": "26c71ed9-1dde-4eda-a5b8-bc3183ec2e85",
+    "UserId": "b6c3e97c-018c-4682-9800-914a9b93f2cd",
+    "Items": [
+      {
+        "ConsoleId": "PS5",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 499.99,
+    "DiscountPercent": 50,
+    "DiscountAmount": 249.995,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 269.995,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-11-21T11:49:09.4753749+04:00"
+  },
+  {
+    "Id": "88622bb4-4a95-4a5d-a0e8-ad6b65aed3f2",
+    "UserId": "c4db2952-6722-46cb-8571-6892bafd1015",
+    "Items": [
+      {
+        "ConsoleId": "PS5",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 499.99,
+    "DiscountPercent": 0,
+    "DiscountAmount": 0.00,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 519.99,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-11-22T16:48:55.9085256+04:00"
+  },
+  {
+    "Id": "ca6aaa56-3f03-4cfe-8e56-0f443e15beb2",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "Items": [
+      {
+        "ConsoleId": "PS5",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 499.99,
+    "DiscountPercent": 50,
+    "DiscountAmount": 249.995,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 269.995,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-12-01T22:02:53.6848162+04:00"
+  },
+  {
+    "Id": "149d9f7d-9121-451e-8439-7478d9c4f8d6",
+    "UserId": "9240048c-a61b-4a69-bd60-70df12b0deb7",
+    "Items": [
+      {
+        "ConsoleId": "SwitchOLED",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 349.99,
+    "DiscountPercent": 50,
+    "DiscountAmount": 174.995,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 194.995,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-12-01T22:36:39.1868399+04:00"
+  },
+  {
+    "Id": "c74c30ed-513d-421b-8024-716ca1192356",
+    "UserId": "00b8b04b-1b67-4b05-be51-d301dd84b8d3",
+    "Items": [
+      {
+        "ConsoleId": "PS5",
+        "Quantity": 2
+      },
+      {
+        "ConsoleId": "SwitchOLED",
+        "Quantity": 1
+      },
+      {
+        "ConsoleId": "XboxSeriesX",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 1829.96,
+    "DiscountPercent": 0,
+    "DiscountAmount": 0.00,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 1849.96,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-12-04T19:52:32.3769183+04:00"
+  },
+  {
+    "Id": "0177443d-bbac-411e-918d-9977164624ec",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "Items": [
+      {
+        "ConsoleId": "SwitchOLED",
+        "Quantity": 1
+      },
+      {
+        "ConsoleId": "PS5",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 849.98,
+    "DiscountPercent": 50,
+    "DiscountAmount": 424.99,
+    "ShippingPrice": 5.00,
+    "TotalPrice": 429.99,
+    "TransportType": 0,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": true,
+    "InstallmentPlanId": "465841e5-5997-418c-af27-c26a544d89ea",
+    "CreatedAt": "2026-12-04T20:01:23.0123416+04:00"
+  },
+  {
+    "Id": "46a9c3ee-2c80-4fcb-a987-29ac371dfe84",
+    "UserId": "50a727dd-3f8d-4096-871a-6e21e28fccf4",
+    "Items": [
+      {
+        "ConsoleId": "SwitchOLED",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 349.99,
+    "DiscountPercent": 0,
+    "DiscountAmount": 0.00,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 369.99,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-12-04T20:09:41.5454098+04:00"
+  },
+  {
+    "Id": "d3df02f0-68a4-4112-b087-3d7557f63ac2",
+    "UserId": "50a727dd-3f8d-4096-871a-6e21e28fccf4",
+    "Items": [
+      {
+        "ConsoleId": "SwitchOLED",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 349.99,
+    "DiscountPercent": 0,
+    "DiscountAmount": 0.00,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 369.99,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-12-04T20:10:45.9219598+04:00"
+  },
+  {
+    "Id": "d5b3b127-c28a-42a2-8cbd-1ac44295c201",
+    "UserId": "ff0fea49-a20d-46b1-9297-3ce44b96d9ae",
+    "Items": [
+      {
+        "ConsoleId": "SwitchOLED",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 349.99,
+    "DiscountPercent": 0,
+    "DiscountAmount": 0.00,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 369.99,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "IsInstallment": false,
+    "InstallmentPlanId": null,
+    "CreatedAt": "2026-12-04T20:32:43.4778205+04:00"
+  }
+]

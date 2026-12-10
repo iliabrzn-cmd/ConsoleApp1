@@ -1,0 +1,65 @@
+[
+  {
+    "Id": "13179d8f-fe80-4141-8e1f-cd6ba219684b",
+    "UserId": "d6539854-bd53-46a4-adf1-f8ff30829138",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-11-22T16:04:01.3591802+04:00"
+  },
+  {
+    "Id": "1b606692-6f65-4e25-ada6-bd9352b32aef",
+    "UserId": "d6539854-bd53-46a4-adf1-f8ff30829138",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-11-22T16:04:14.700015+04:00"
+  },
+  {
+    "Id": "4a2b6fc2-c773-494c-86c8-f708ab41358b",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-11-22T16:05:34.9486751+04:00"
+  },
+  {
+    "Id": "62446482-2d57-46cf-b2c8-41060078c995",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-12-04T20:01:56.230204+04:00"
+  },
+  {
+    "Id": "62527e82-01c7-4372-babe-0f100e3d22af",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-12-04T20:02:03.8394755+04:00"
+  },
+  {
+    "Id": "c998a844-1254-405a-a952-14690e831f73",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-12-04T20:02:36.4273344+04:00"
+  },
+  {
+    "Id": "7e392ef5-8e96-48fa-bbbc-a277aea5add1",
+    "UserId": "50a727dd-3f8d-4096-871a-6e21e28fccf4",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-12-04T20:10:01.1740527+04:00"
+  },
+  {
+    "Id": "b9f381eb-3a9c-4cd1-a2f7-637ba21c69f6",
+    "UserId": "50a727dd-3f8d-4096-871a-6e21e28fccf4",
+    "ConsoleId": "PS5",
+    "Quantity": 1,
+    "RequestedAt": "2026-12-04T20:10:15.358408+04:00"
+  },
+  {
+    "Id": "63f57953-dfae-41d2-ab60-6a2a1b7467e6",
+    "UserId": "50a727dd-3f8d-4096-871a-6e21e28fccf4",
+    "ConsoleId": "PS5",
+    "Quantity": 2,
+    "RequestedAt": "2026-12-04T20:10:16.4830532+04:00"
+  }
+]

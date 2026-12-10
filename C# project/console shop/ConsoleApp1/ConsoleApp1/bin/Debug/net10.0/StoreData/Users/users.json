@@ -1,0 +1,62 @@
+[
+  {
+    "Id": "ccc9b925-1209-4b32-868c-eaabd15e5fc7",
+    "Name": "Ilia",
+    "FirstName": "",
+    "LastName": "",
+    "Status": 1,
+    "Email": "Ilia@gmail.com",
+    "PasswordSalt": "",
+    "PasswordHash": ""
+  },
+  {
+    "Id": "121edfd2-440d-4cd0-a322-f623dad1b9cf",
+    "Name": "Ilia",
+    "FirstName": "",
+    "LastName": "",
+    "Status": 1,
+    "Email": "Ilia@gmail",
+    "PasswordSalt": "",
+    "PasswordHash": ""
+  },
+  {
+    "Id": "4ee3d465-3c47-464d-9981-fa715cb540b0",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "Ilia@gamil.com",
+    "PasswordSalt": "AxEL7lGjXwZLuJyf6qRGow==",
+    "PasswordHash": "Rx1VK2s7mb10Zkt0dmLbJpJ1FFM4e4N2mOa4Sw7Pu90="
+  },
+  {
+    "Id": "2cc987f4-6123-46fa-b5db-d78e94d25669",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 1,
+    "Email": "Ilia@gamil.com",
+    "PasswordSalt": "SxSzPH/DnIFe3eH/htZyAQ==",
+    "PasswordHash": "ndTiiQeqERRZJEPYTrbCM8DiahPDe5R5KrI8QHYugsM="
+  },
+  {
+    "Id": "51492094-bfdf-4cfe-941e-69e4d6371712",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 0,
+    "Email": "Ilia.brzn@gmail.com",
+    "PasswordSalt": "DbqOEv4ZHh6OUm8yoL57GQ==",
+    "PasswordHash": "8LTRNaK2qDM9DzoNMSMYuoKuhMwjg7o4Fn6MIsIxbnM="
+  },
+  {
+    "Id": "719d289a-ddf9-4422-9f3e-ff09fd433961",
+    "Name": "Ilia Barazna",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Status": 2,
+    "Email": "Ilia.brzn@gmail.com",
+    "PasswordSalt": "YlGRSKc7/Ouy3TfnHIqDAA==",
+    "PasswordHash": "VoJgjImwe9wcRl/d3QDL/DJXp5i2mvm\u002BJsN0jZmfI8A="
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "Id": "3c7667d8-f19e-41f3-a678-1be2d4aad4c6",
+    "EventType": "Registration",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "Registered account for Ilia Barazna",
+    "Timestamp": "2026-12-04T23:38:08.6506652+04:00"
+  },
+  {
+    "Id": "f7e58120-9592-484c-a674-b5a094b51e3b",
+    "EventType": "Purchase",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "Purchased Retro Handheld Console x 1; total $189.00",
+    "Timestamp": "2026-12-04T23:38:51.3801345+04:00"
+  },
+  {
+    "Id": "ae04e7fb-d101-4813-8cbe-37aaff48bf81",
+    "EventType": "CV submitted",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "CV 109e1450-2daf-4436-8cc6-c74fd687001c submitted by Ilia Barazna",
+    "Timestamp": "2026-12-04T23:39:55.6082879+04:00"
+  },
+  {
+    "Id": "cad346a6-97dc-4936-97b9-9219ae0b9a3a",
+    "EventType": "Registration",
+    "UserId": "370b104b-ec8e-46ba-a42a-63c7bd54ddb0",
+    "Username": "Ilia Barazna",
+    "Details": "Registered account for Ilia Barazna",
+    "Timestamp": "2026-12-06T11:55:53.5808277+04:00"
+  },
+  {
+    "Id": "b2d42d99-6fd9-456e-a887-d791661d7834",
+    "EventType": "CV submitted",
+    "UserId": "370b104b-ec8e-46ba-a42a-63c7bd54ddb0",
+    "Username": "Ilia Barazna",
+    "Details": "CV 578e1452-2424-4852-b82d-8d31958b1dad submitted by Ilia Barazna",
+    "Timestamp": "2026-12-06T11:56:25.8516357+04:00"
+  },
+  {
+    "Id": "faa9ca14-06bf-47fa-9357-cbb82b5f6f2e",
+    "EventType": "CV submitted",
+    "UserId": "370b104b-ec8e-46ba-a42a-63c7bd54ddb0",
+    "Username": "Ilia Barazna",
+    "Details": "CV f13145d8-aa66-4efd-8ee5-ff34a6ce5ed2 submitted by Ilia Barazna",
+    "Timestamp": "2026-12-06T11:56:41.7512246+04:00"
+  },
+  {
+    "Id": "fb735a1b-0118-4f13-b16a-371886debc66",
+    "EventType": "CV reviewed",
+    "UserId": "370b104b-ec8e-46ba-a42a-63c7bd54ddb0",
+    "Username": "Ilia Barazna",
+    "Details": "Accepted CV for Ilia Barazna",
+    "Timestamp": "2026-12-06T11:57:22.6519382+04:00"
+  },
+  {
+    "Id": "b6ff2789-0436-4dfc-85db-239e43fe9bae",
+    "EventType": "Employee removed",
+    "UserId": "370b104b-ec8e-46ba-a42a-63c7bd54ddb0",
+    "Username": "Ilia Barazna",
+    "Details": "Removed Ilia Barazna (34511dc1-ef57-4d67-8bb1-5a1c80ee047e)",
+    "Timestamp": "2026-12-06T11:57:35.2983362+04:00"
+  },
+  {
+    "Id": "b876ab04-710f-4a86-80d4-7ae2942f95c2",
+    "EventType": "Product added",
+    "UserId": "370b104b-ec8e-46ba-a42a-63c7bd54ddb0",
+    "Username": "Ilia Barazna",
+    "Details": "Added R36S (a74190ba-37c1-4cb2-9bf9-50d82eed4de0)",
+    "Timestamp": "2026-12-06T11:58:10.5432906+04:00"
+  },
+  {
+    "Id": "32699344-beec-42ee-ad2d-f42a4a29a0eb",
+    "EventType": "Registration",
+    "UserId": "e671db99-9984-494c-94d3-4ec7b705d6b6",
+    "Username": "Nika Barazna",
+    "Details": "Registered account for Nika Barazna",
+    "Timestamp": "2026-12-08T22:25:34.4414711+04:00"
+  },
+  {
+    "Id": "1f51432d-e038-45c9-91f9-c710710e0fd2",
+    "EventType": "CV submitted",
+    "UserId": "e671db99-9984-494c-94d3-4ec7b705d6b6",
+    "Username": "Nika Barazna",
+    "Details": "CV 51aefe5c-3531-4a8d-83d4-85877c5eba9e submitted by Nika Barazna",
+    "Timestamp": "2026-12-08T22:26:14.467692+04:00"
+  },
+  {
+    "Id": "aedb71c5-0ef7-4a10-ac2a-995ca4077aeb",
+    "EventType": "Registration",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Registered account for Ilia Barazna",
+    "Timestamp": "2026-12-08T22:26:42.5256088+04:00"
+  },
+  {
+    "Id": "354c95d8-2f6d-42ff-9afb-d8310a4ce6d4",
+    "EventType": "CV reviewed",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Accepted CV for Nika Barazna",
+    "Timestamp": "2026-12-08T22:27:25.7589006+04:00"
+  },
+  {
+    "Id": "4bc6fe3c-ed2b-425f-b5c6-b46470d58dd2",
+    "EventType": "User deleted",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Deleted user e671db99-9984-494c-94d3-4ec7b705d6b6 (Nika Barazna)",
+    "Timestamp": "2026-12-08T22:28:21.7943785+04:00"
+  },
+  {
+    "Id": "a7e6627d-b888-4e6e-8d64-77cc49065dc0",
+    "EventType": "CV reviewed",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Rejected CV for Ilia Barazna",
+    "Timestamp": "2026-12-08T22:28:59.3116572+04:00"
+  },
+  {
+    "Id": "2f8beaa8-fa0a-4786-ae02-c4d9450cde09",
+    "EventType": "Product added",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Added ili (7e43cc21-bb03-475a-a548-12f09ed92135)",
+    "Timestamp": "2026-12-08T22:29:11.0636003+04:00"
+  },
+  {
+    "Id": "91cb3b8a-6fa6-41a7-9e14-fa0efdc8cafd",
+    "EventType": "Product updated",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Updated ili (7e43cc21-bb03-475a-a548-12f09ed92135); price $100.00, stock 10",
+    "Timestamp": "2026-12-08T22:30:54.9568479+04:00"
+  },
+  {
+    "Id": "85048746-9e65-405d-b39f-d7587954abe2",
+    "EventType": "Employee updated",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Updated Giorgi Beridze (620032c8-c384-426f-aa58-3dac3ecb2814); position Manager, salary $2800.00",
+    "Timestamp": "2026-12-08T22:31:23.8102689+04:00"
+  },
+  {
+    "Id": "8cc35c76-60d0-476f-baa3-d9f77b71bbe8",
+    "EventType": "Employee removed",
+    "UserId": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "Details": "Removed Mariam Lomidze (0bc3a34b-81a3-4467-a5fb-4f398c7b5d99)",
+    "Timestamp": "2026-12-08T22:31:35.6303816+04:00"
+  },
+  {
+    "Id": "928d1d2c-e9c0-469b-b0c9-b0a7e4f72859",
+    "EventType": "Login",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "User Ilia Barazna logged in",
+    "Timestamp": "2026-12-08T22:32:18.1901728+04:00"
+  },
+  {
+    "Id": "5c6df310-b59d-4c0f-9cd6-3afcd21bf664",
+    "EventType": "Product deleted",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "Deleted ili (7e43cc21-bb03-475a-a548-12f09ed92135)",
+    "Timestamp": "2026-12-08T22:32:37.9341883+04:00"
+  },
+  {
+    "Id": "bc381bcc-9d9c-4c9f-88aa-d13039447818",
+    "EventType": "Product deleted",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "Deleted R36S (a74190ba-37c1-4cb2-9bf9-50d82eed4de0)",
+    "Timestamp": "2026-12-08T22:32:47.722058+04:00"
+  },
+  {
+    "Id": "ceeb1001-007b-4def-8608-4d505815f3d8",
+    "EventType": "Registration",
+    "UserId": "6e4848e9-9dba-4d71-a7b6-3d1af40a081d",
+    "Username": "Ilia Barazna",
+    "Details": "Registered account for Ilia Barazna",
+    "Timestamp": "2026-12-09T22:02:24.5658352+04:00"
+  },
+  {
+    "Id": "d9c33e70-250a-4075-bb53-617646d39cef",
+    "EventType": "Product added",
+    "UserId": "6e4848e9-9dba-4d71-a7b6-3d1af40a081d",
+    "Username": "Ilia Barazna",
+    "Details": "Added R36S (d7b55fe6-9376-4ae4-ba1f-95e090936c02)",
+    "Timestamp": "2026-12-09T22:02:47.6339954+04:00"
+  },
+  {
+    "Id": "b30305bf-0d41-4cfa-b5c3-c2cf3f599b1e",
+    "EventType": "Login",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "User Ilia Barazna logged in",
+    "Timestamp": "2026-12-09T22:06:20.8711167+04:00"
+  },
+  {
+    "Id": "c22b4859-78a9-4df4-8b70-a41d41de2a98",
+    "EventType": "Product added",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "Added R36S (e15627f4-d469-4095-862e-d878b055b5c7)",
+    "Timestamp": "2026-12-09T22:06:38.2233348+04:00"
+  },
+  {
+    "Id": "5c71d32d-f1b5-4d15-9d4c-8c8c52be8658",
+    "EventType": "Login",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "User Ilia Barazna logged in",
+    "Timestamp": "2026-12-09T22:11:41.8451003+04:00"
+  },
+  {
+    "Id": "dc01e40d-a4fb-46de-9aa3-f6dc618cc135",
+    "EventType": "Product added",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "Added R36S (ae0240bf-791d-454e-92ed-6e47c2a0d011)",
+    "Timestamp": "2026-12-09T22:12:10.4538966+04:00"
+  },
+  {
+    "Id": "70ae3bc8-ea66-43a4-aed1-0686a6679505",
+    "EventType": "Product deleted",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "Details": "Deleted R36S (ae0240bf-791d-454e-92ed-6e47c2a0d011)",
+    "Timestamp": "2026-12-09T22:12:42.4920615+04:00"
+  }
+]

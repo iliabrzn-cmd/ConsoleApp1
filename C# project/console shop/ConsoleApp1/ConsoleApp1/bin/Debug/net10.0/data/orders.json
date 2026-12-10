@@ -1,0 +1,19 @@
+[
+  {
+    "Id": "05a6aca1-d389-4be3-9c0e-49852cf7cc4b",
+    "UserId": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Items": [
+      {
+        "ConsoleId": "P013",
+        "Quantity": 1
+      }
+    ],
+    "OriginalTotal": 239.00,
+    "AppliedPromotions": [
+      "$50 console discount per unit: -$50.00"
+    ],
+    "FinalTotal": 189.00,
+    "PaymentMethod": "Card ending 3456",
+    "CreatedAt": "2026-12-04T23:38:51.3465209+04:00"
+  }
+]

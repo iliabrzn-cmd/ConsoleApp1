@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "PS5",
+    "Name": "PlayStation 5",
+    "Type": 0,
+    "Price": 499.99,
+    "Stock": 10
+  },
+  {
+    "Id": "XboxSeriesX",
+    "Name": "Xbox Series X",
+    "Type": 1,
+    "Price": 479.99,
+    "Stock": 10
+  },
+  {
+    "Id": "SwitchOLED",
+    "Name": "Nintendo Switch OLED",
+    "Type": 2,
+    "Price": 349.99,
+    "Stock": 9
+  }
+]

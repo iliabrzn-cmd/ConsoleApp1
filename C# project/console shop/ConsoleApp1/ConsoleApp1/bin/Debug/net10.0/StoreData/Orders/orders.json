@@ -1,0 +1,21 @@
+[
+  {
+    "Id": "df1ce121-2c35-4eb7-bd08-24690cc13481",
+    "UserId": "719d289a-ddf9-4422-9f3e-ff09fd433961",
+    "Items": [
+      {
+        "ConsoleId": "SwitchOLED",
+        "Quantity": 1
+      }
+    ],
+    "ItemsTotal": 349.99,
+    "DiscountPercent": 50,
+    "DiscountAmount": 174.995,
+    "ShippingPrice": 20.00,
+    "TotalPrice": 194.995,
+    "TransportType": 2,
+    "Status": 0,
+    "CardLastFourDigits": "3456",
+    "CreatedAt": "2026-11-20T21:37:32.3623043+04:00"
+  }
+]

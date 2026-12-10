@@ -1,0 +1,142 @@
+[
+  {
+    "Id": "P001",
+    "Name": "PlayStation 5 Slim",
+    "Type": 0,
+    "Price": 1499,
+    "Stock": 12
+  },
+  {
+    "Id": "P002",
+    "Name": "Xbox Series X",
+    "Type": 0,
+    "Price": 1449,
+    "Stock": 9
+  },
+  {
+    "Id": "P003",
+    "Name": "Nintendo Switch OLED",
+    "Type": 0,
+    "Price": 999,
+    "Stock": 15
+  },
+  {
+    "Id": "P004",
+    "Name": "DualSense Wireless Controller",
+    "Type": 1,
+    "Price": 199,
+    "Stock": 25
+  },
+  {
+    "Id": "P005",
+    "Name": "Xbox Wireless Controller",
+    "Type": 1,
+    "Price": 179,
+    "Stock": 20
+  },
+  {
+    "Id": "P006",
+    "Name": "Gaming Mechanical Keyboard",
+    "Type": 2,
+    "Price": 229,
+    "Stock": 18
+  },
+  {
+    "Id": "P007",
+    "Name": "Wireless Gaming Mouse",
+    "Type": 2,
+    "Price": 159,
+    "Stock": 22
+  },
+  {
+    "Id": "P008",
+    "Name": "Gaming Headset 7.1",
+    "Type": 3,
+    "Price": 189,
+    "Stock": 16
+  },
+  {
+    "Id": "P009",
+    "Name": "27\" 165Hz Gaming Monitor",
+    "Type": 4,
+    "Price": 749,
+    "Stock": 8
+  },
+  {
+    "Id": "P010",
+    "Name": "1TB M.2 NVMe SSD",
+    "Type": 5,
+    "Price": 249,
+    "Stock": 14
+  },
+  {
+    "Id": "P011",
+    "Name": "32GB USB 3.2 Flash Drive",
+    "Type": 6,
+    "Price": 49,
+    "Stock": 40
+  },
+  {
+    "Id": "P012",
+    "Name": "64GB microSD Card",
+    "Type": 6,
+    "Price": 39,
+    "Stock": 35
+  },
+  {
+    "Id": "P013",
+    "Name": "Retro Handheld Console",
+    "Type": 0,
+    "Price": 219,
+    "Stock": 11
+  },
+  {
+    "Id": "P014",
+    "Name": "Controller Charging Dock",
+    "Type": 1,
+    "Price": 79,
+    "Stock": 19
+  },
+  {
+    "Id": "P015",
+    "Name": "XL Desk Mat",
+    "Type": 1,
+    "Price": 59,
+    "Stock": 30
+  },
+  {
+    "Id": "P016",
+    "Name": "HDMI 2.1 Cable",
+    "Type": 7,
+    "Price": 35,
+    "Stock": 50
+  },
+  {
+    "Id": "P017",
+    "Name": "Portable SSD 256GB",
+    "Type": 6,
+    "Price": 129,
+    "Stock": 13
+  },
+  {
+    "Id": "P018",
+    "Name": "Webcam Full HD",
+    "Type": 2,
+    "Price": 119,
+    "Stock": 10
+  },
+  {
+    "Id": "P019",
+    "Name": "Surge Protector Power Strip",
+    "Type": 1,
+    "Price": 69,
+    "Stock": 24
+  },
+  {
+    "Id": "P020",
+    "Name": "Console Travel Hard Case",
+    "Type": 1,
+    "Price": 89,
+    "Stock": 17
+  }
+]

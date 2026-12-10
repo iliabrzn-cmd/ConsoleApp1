@@ -1,0 +1,49 @@
+D:\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+D:\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+D:\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+D:\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.dev.json
+D:\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+D:\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+D:\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleA.CB28C8CC.Up2Date
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.dev.json
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleA.CB28C8CC.Up2Date
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\Spectre.Console.dll
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\DESKTOP.GE\AppData\Local\Temp\consoleapp1-build-check\ConsoleApp1.exe
+C:\Users\DESKTOP.GE\AppData\Local\Temp\consoleapp1-build-check\ConsoleApp1.deps.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\consoleapp1-build-check\ConsoleApp1.runtimeconfig.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\consoleapp1-build-check\ConsoleApp1.runtimeconfig.dev.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\consoleapp1-build-check\ConsoleApp1.dll
+C:\Users\DESKTOP.GE\AppData\Local\Temp\consoleapp1-build-check\ConsoleApp1.pdb
+D:\C# project\console shop\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\data\products.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\ConsoleApp1-validation\data\products.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\ConsoleApp1-validation\ConsoleApp1.exe
+C:\Users\DESKTOP.GE\AppData\Local\Temp\ConsoleApp1-validation\ConsoleApp1.deps.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\ConsoleApp1-validation\ConsoleApp1.runtimeconfig.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\ConsoleApp1-validation\ConsoleApp1.runtimeconfig.dev.json
+C:\Users\DESKTOP.GE\AppData\Local\Temp\ConsoleApp1-validation\ConsoleApp1.dll
+C:\Users\DESKTOP.GE\AppData\Local\Temp\ConsoleApp1-validation\ConsoleApp1.pdb

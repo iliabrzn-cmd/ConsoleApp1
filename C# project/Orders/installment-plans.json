@@ -1,0 +1,14 @@
+[
+  {
+    "Id": "465841e5-5997-418c-af27-c26a544d89ea",
+    "UserId": "25909f26-cea3-4a03-b750-b46c4077ccbf",
+    "OrderId": "0177443d-bbac-411e-918d-9977164624ec",
+    "OriginalBalance": 429.99,
+    "RemainingBalance": 429.99,
+    "MonthlyPayment": 17.92,
+    "TotalMonths": 24,
+    "MonthsRemaining": 24,
+    "NextPaymentDate": "2027-01-04T20:01:23.014515+04:00",
+    "IsActive": true
+  }
+]

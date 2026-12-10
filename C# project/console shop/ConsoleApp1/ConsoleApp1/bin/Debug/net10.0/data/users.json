@@ -1,0 +1,54 @@
+[
+  {
+    "Id": "e97802ac-f2c2-48fa-b057-9bf4ef784e4b",
+    "Username": "Ilia Barazna",
+    "PasswordHash": "5QT6HNLSo\u002B\u002Bofa6ObqakeTSXK5J6brc8g/T8N\u002BbmY5A=",
+    "PasswordSalt": "/DmKbUDom/R9cHZpjUVkLw==",
+    "Email": "Ilia@gmail.com",
+    "Role": 0,
+    "RegisteredAt": "2026-12-04T23:38:08.6075419+04:00",
+    "LastLoginAt": "2026-12-09T22:11:41.5757414+04:00",
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Name": "Ilia Barazna"
+  },
+  {
+    "Id": "370b104b-ec8e-46ba-a42a-63c7bd54ddb0",
+    "Username": "Ilia Barazna",
+    "PasswordHash": "B2C6ssXzwXo4NAYY11Pa8IhCSHhBMDzGAzxHGHpdDKY=",
+    "PasswordSalt": "I4pXaF8JzWsg0nm8hm8hcg==",
+    "Email": "Ilia@gmail.com",
+    "Role": 0,
+    "RegisteredAt": "2026-12-06T11:55:53.5509173+04:00",
+    "LastLoginAt": null,
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Name": "Ilia Barazna"
+  },
+  {
+    "Id": "2542f17e-8a6f-4fa2-b76c-4ef100ffa1d1",
+    "Username": "Ilia Barazna",
+    "PasswordHash": "iebz6t/qmzVVZQ87uSoBIN65t5Q3F48ARslHD5HCvUE=",
+    "PasswordSalt": "y/4IPUynhOoUrqJoiss1BQ==",
+    "Email": "Ilia@gmail.com",
+    "Role": 0,
+    "RegisteredAt": "2026-12-08T22:26:42.5103002+04:00",
+    "LastLoginAt": null,
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Name": "Ilia Barazna"
+  },
+  {
+    "Id": "6e4848e9-9dba-4d71-a7b6-3d1af40a081d",
+    "Username": "Ilia Barazna",
+    "PasswordHash": "Epejtk0InXFdBzjj7RUhuT1ybCITzSRHm1wvvFg5r8w=",
+    "PasswordSalt": "teTzkSWfQZcP0iiP/dxGWg==",
+    "Email": "Ilia@gmail.com",
+    "Role": 0,
+    "RegisteredAt": "2026-12-09T22:02:24.5164724+04:00",
+    "LastLoginAt": null,
+    "FirstName": "Ilia",
+    "LastName": "Barazna",
+    "Name": "Ilia Barazna"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "Id": "bad92ffa-25b2-4e04-ac4d-1d2911bb7248",
+    "FirstName": "Alex",
+    "LastName": "Morgan",
+    "Age": 38,
+    "Position": "Store Manager",
+    "Salary": 72000,
+    "StartDate": "2018-12-04T20:35:31.8983082+04:00",
+    "FullName": "Alex Morgan",
+    "TenureYears": 8
+  },
+  {
+    "Id": "bd68cf65-5d6e-4d8f-be0d-8b27edf1f9f2",
+    "FirstName": "Jordan",
+    "LastName": "Lee",
+    "Age": 31,
+    "Position": "Sales Associate",
+    "Salary": 42000,
+    "StartDate": "2022-12-04T20:35:31.8983082+04:00",
+    "FullName": "Jordan Lee",
+    "TenureYears": 4
+  },
+  {
+    "Id": "99f1c519-e927-4dd2-9a3c-40c74204bad9",
+    "FirstName": "Taylor",
+    "LastName": "Patel",
+    "Age": 27,
+    "Position": "Inventory Specialist",
+    "Salary": 46000,
+    "StartDate": "2024-12-04T20:35:31.8983082+04:00",
+    "FullName": "Taylor Patel",
+    "TenureYears": 1
+  }
+]
